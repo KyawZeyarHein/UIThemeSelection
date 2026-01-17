@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/UIThemeSelection/static/css/main.7cb9ebc8.css",
+    "main.js": "/UIThemeSelection/static/js/main.eef40dd3.js",
+    "index.html": "/UIThemeSelection/index.html",
+    "main.7cb9ebc8.css.map": "/UIThemeSelection/static/css/main.7cb9ebc8.css.map",
+    "main.eef40dd3.js.map": "/UIThemeSelection/static/js/main.eef40dd3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7cb9ebc8.css",
+    "static/js/main.eef40dd3.js"
+  ]
+}
